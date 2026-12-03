@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+*.safetensors
+*.bin
+jax_cache/
+.DS_Store
+uv.lock
